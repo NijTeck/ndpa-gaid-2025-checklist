@@ -5,11 +5,11 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ndpa-gaid-2025-checklist"
 version = "1.0.0"
-description = "Open-source Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 Schedule 2 Compliance Audit Return dataset and CLI by Estreat Limited."
+description = "Open-source Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 Schedule 2 Compliance Audit Return dataset and CLI by Estreat Solutions Limited."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Estreat Limited", email = "hello@estreat.ng" }]
+authors = [{ name = "Estreat Solutions Limited", email = "hello@estreat.ng" }]
 keywords = ["ndpa", "ndpc", "gaid-2025", "nigeria", "data-protection", "privacy", "compliance", "grc", "dpco", "checklist"]
 classifiers = [
   "Development Status :: 5 - Production/Stable",
