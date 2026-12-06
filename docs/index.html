@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NDPA 2023 and GAID 2025 Open Reference Checklist | Estreat Limited</title>
+  <meta name="description" content="Open-source machine-readable Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 Schedule 2 Compliance Audit Return checklist, 72-hour WAT breach rules, and MCP server by Estreat Limited." />
+  <link rel="canonical" href="https://nijteck.github.io/ndpa-gaid-2025-checklist/" />
+  <style>
+    :root { --bg:#ffffff; --ink:#0a0a0a; --muted:#525252; --rule:#e5e5e5; --surface:#f7f7f7; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:860px; margin:0 auto; padding:48px 24px 72px; }
+    header { border-bottom:1px solid var(--rule); padding-bottom:28px; margin-bottom:32px; }
+    h1 { font-size:2rem; line-height:1.2; letter-spacing:-0.02em; margin:0 0 12px; }
+    h2 { font-size:1.25rem; margin:32px 0 12px; padding-top:16px; border-top:1px solid var(--rule); }
+    p { color:var(--muted); margin:0 0 14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:20px 0; }
+    .card { border:1px solid var(--rule); padding:16px; background:var(--bg); }
+    .card h3 { font-size:1rem; margin:0 0 6px; color:var(--ink); }
+    .card p { font-size:0.92rem; margin:0 0 10px; }
+    a { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
+    code, pre { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; background:var(--surface); }
+    pre { padding:14px 16px; border:1px solid var(--rule); overflow-x:auto; font-size:0.88rem; }
+    ul { padding-left:20px; color:var(--muted); }
+    li { margin-bottom:6px; }
+    footer { margin-top:44px; padding-top:20px; border-top:1px solid var(--rule); font-size:0.88rem; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>NDPA 2023 and GAID 2025 Open Compliance Reference</h1>
+      <p>Machine-readable JSON datasets, printable Schedule 2 Compliance Audit Return (CAR) checklist, zero-dependency Python CLI, and hosted Model Context Protocol (MCP) server maintained by <a href="https://estreat.ng/">Estreat Limited</a> (Lagos, Nigeria).</p>
+    </header>
+
+    <h2>Free Interactive Nigerian NDPA Tools</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>5-Question Readiness Check</h3>
+        <p>Identify governance, RoPA, DPIA, rights and audit evidence gaps in two minutes with zero login.</p>
+        <a href="https://estreat.ng/readiness/">Open Readiness Check</a>
+      </div>
+      <div class="card">
+        <h3>72-Hour Breach Calculator (WAT)</h3>
+        <p>Compute your exact NDPA 2023 Section 40 NDPC notification window in West Africa Time (UTC+1).</p>
+        <a href="https://estreat.ng/tools/breach-clock/">Open Breach Clock</a>
+      </div>
+      <div class="card">
+        <h3>2027 NDPC CAR Checklist</h3>
+        <p>Four-part Schedule 2 evidence plan and Q1 licensed DPCO handoff timeline ahead of 31 March.</p>
+        <a href="https://estreat.ng/guides/ndpc-car-checklist-2027/">Read 2027 CAR Guide</a>
+      </div>
+      <div class="card">
+        <h3>Hosted NDPA MCP Server</h3>
+        <p>Connect Claude, Cursor, VS Code or ChatGPT directly to <code>ng.estreat/ndpa-reference</code> in AWS Africa.</p>
+        <a href="https://mcp.estreat.ng/mcp">https://mcp.estreat.ng/mcp</a>
+      </div>
+    </div>
+
+    <h2>Sector Compliance Guides (Nigeria)</h2>
+    <ul>
+      <li><a href="https://estreat.ng/industries/fintech-banking-ndpa/">Fintech, Commercial Banks, MFBs and PSPs</a>: KYC/BVN/NIN RoPA, UHL/EHL tier scope, high-risk DPIAs and 72-hour breach logging.</li>
+      <li><a href="https://estreat.ng/industries/healthcare-ndpa/">Hospitals, HMOs, Laboratories and Healthtech</a>: sensitive health data safeguards, mandatory DPIAs and EHR processor DPAs.</li>
+      <li><a href="https://estreat.ng/industries/sme-saas-ndpa/">SMEs, SaaS Startups, Telecoms and E-Commerce</a>: tier confirmation, cross-border cloud transfer bases and lean CAR preparation.</li>
+      <li><a href="https://estreat.ng/dpco/">Licensed Data Protection Compliance Organisations (DPCOs)</a>: structured Schedule 2 evidence packs for multi-client review.</li>
+    </ul>
+
+    <h2>CLI and Machine-Readable Datasets</h2>
+    <pre>git clone https://github.com/NijTeck/ndpa-gaid-2025-checklist.git
+cd ndpa-gaid-2025-checklist
+python3 ndpa_checklist.py breach 2026-12-06 09:30
+python3 ndpa_checklist.py car-deadline --incorporated 2021-04-15 --tier EHL</pre>
+    <ul>
+      <li>Source repository: <a href="https://github.com/NijTeck/ndpa-gaid-2025-checklist">NijTeck/ndpa-gaid-2025-checklist</a> (MIT License)</li>
+      <li>MCP server source: <a href="https://github.com/NijTeck/estreat-ndpa-mcp">NijTeck/estreat-ndpa-mcp</a> (MIT License)</li>
+      <li>Official MCP Registry: <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=ng.estreat">ng.estreat/ndpa-reference</a></li>
+      <li>mcptry directory listing: <a href="https://mcptry.com/servers/ng.estreat/ndpa-reference">mcptry.com/servers/ng.estreat/ndpa-reference</a></li>
+    </ul>
+
+    <footer>
+      <strong>Regulatory Boundary:</strong> Estreat Limited (<a href="https://estreat.ng/">https://estreat.ng/</a>) is a software company in Lagos, Nigeria. It is not a licensed Data Protection Compliance Organisation (DPCO) and not a law firm. Always confirm tier designations, statutory notices and annual CAR filings with a licensed DPCO.
+    </footer>
+  </div>
+</body>
+</html>
