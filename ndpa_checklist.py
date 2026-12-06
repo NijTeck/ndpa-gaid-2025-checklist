@@ -12,7 +12,19 @@ from datetime import date, datetime, timedelta, timezone
 
 WAT = timezone(timedelta(hours=1), name="WAT")
 NDPA_ASSENT_DATE = date(2023, 6, 12)
-DATA_DIR = pathlib.Path(__file__).resolve().parent / "data"
+
+
+def _resolve_data_dir() -> pathlib.Path:
+    local_dir = pathlib.Path(__file__).resolve().parent / "data"
+    if local_dir.is_dir():
+        return local_dir
+    installed_dir = pathlib.Path(sys.prefix) / "share" / "ndpa-gaid-2025-checklist" / "data"
+    if installed_dir.is_dir():
+        return installed_dir
+    return local_dir
+
+
+DATA_DIR = _resolve_data_dir()
 
 
 def load_checklist() -> dict:

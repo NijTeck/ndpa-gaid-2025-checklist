@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ndpa-gaid-2025-checklist"
+version = "1.0.0"
+description = "Open-source Nigeria Data Protection Act (NDPA) 2023 and GAID 2025 Schedule 2 Compliance Audit Return dataset and CLI by Estreat Limited."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Estreat Limited", email = "hello@estreat.ng" }]
+keywords = ["ndpa", "ndpc", "gaid-2025", "nigeria", "data-protection", "privacy", "compliance", "grc", "dpco", "checklist"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Legal Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://estreat.ng"
+Documentation = "https://estreat.ng/guides/ndpc-car-checklist-2027/"
+Repository = "https://github.com/NijTeck/ndpa-gaid-2025-checklist"
+Issues = "https://github.com/NijTeck/ndpa-gaid-2025-checklist/issues"
+
+[project.scripts]
+ndpa-checklist = "ndpa_checklist:main"
+
+[tool.setuptools]
+py-modules = ["ndpa_checklist"]
+include-package-data = true
+
+[tool.setuptools.data-files]
+"share/ndpa-gaid-2025-checklist/data" = [
+  "data/gaid-2025-schedule2-checklist.json",
+  "data/ndpa-2023-reference.json",
+]
