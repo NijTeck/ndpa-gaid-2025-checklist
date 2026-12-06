@@ -35,6 +35,20 @@ python3 ndpa_checklist.py list --domain breach
 - [Estreat for Licensed DPCOs](https://estreat.ng/dpco/)
 - [Estreat NDPA MCP Server](https://github.com/NijTeck/estreat-ndpa-mcp) (connect NDPA/GAID references directly to Claude, Cursor, VS Code, or ChatGPT)
 
+## Official Estreat Channels
+
+- Website: [estreat.ng](https://estreat.ng/)
+- YouTube: [youtube.com/@EstreatNG](https://www.youtube.com/@EstreatNG)
+- LinkedIn: [linkedin.com/company/estreat](https://www.linkedin.com/company/estreat/)
+- X: [x.com/estreatng](https://x.com/estreatng)
+- Substack: [estreatng.substack.com](https://estreatng.substack.com/)
+- DEV Community: [dev.to/estreat](https://dev.to/estreat)
+- Hugging Face Dataset: [estreatng/nigeria-ndpa-2023-gaid-2025](https://huggingface.co/datasets/estreatng/nigeria-ndpa-2023-gaid-2025)
+- Crunchbase: [crunchbase.com/organization/estreat](https://www.crunchbase.com/organization/estreat)
+- Crozdesk: [crozdesk.com/software/estreat](https://crozdesk.com/software/estreat)
+- SaaSHub: [saashub.com/estreat](https://www.saashub.com/estreat)
+- PyPI: [pypi.org/project/ndpa-gaid-2025-checklist](https://pypi.org/project/ndpa-gaid-2025-checklist/)
+
 ## Regulatory Boundary
 
 Estreat Solutions Limited builds data protection compliance software in Lagos, Nigeria. Estreat is **not** a licensed Data Protection Compliance Organisation (DPCO) and **not** a law firm. Organisations required to file an annual Compliance Audit Return must have their audit conducted and filed through a DPCO licensed by the Nigeria Data Protection Commission (NDPC).
