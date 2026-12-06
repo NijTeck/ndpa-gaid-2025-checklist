@@ -2,9 +2,9 @@
 
 An open-source, machine-readable preparation checklist for Nigerian Data Controllers, Data Processors, DPOs, and licensed DPCOs preparing for the annual **NDPC Compliance Audit Return (CAR)** under the **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
 
-Maintained by [Estreat Limited](https://estreat.ng/) (Lagos, Nigeria). For an interactive 5-question check, see the free [Estreat NDPA Readiness Check](https://estreat.ng/readiness/) and the free [72-Hour NDPA Breach Notification Calculator](https://estreat.ng/tools/breach-clock/).
+Maintained by [Estreat Solutions Limited](https://estreat.ng/) (Lagos, Nigeria). For an interactive 5-question check, see the free [Estreat NDPA Readiness Check](https://estreat.ng/readiness/) and the free [72-Hour NDPA Breach Notification Calculator](https://estreat.ng/tools/breach-clock/).
 
-> **Regulatory Notice:** Estreat Limited is a software company, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. This repository is a structured preparation reference; always confirm filing eligibility, tier classification, and official Commission notices with a licensed DPCO.
+> **Regulatory Notice:** Estreat Solutions Limited is a software company, not a licensed Data Protection Compliance Organisation (DPCO) or law firm. This repository is a structured preparation reference; always confirm filing eligibility, tier classification, and official Commission notices with a licensed DPCO.
 
 ## Part 0: Scope and Designation: NDPC Registration and DCPMI Tier Confirmation
 **Statutory Reference:** `NDPA 2023 s.44; GAID 2025 Art. 8-10` | [Detailed Guide](https://estreat.ng/guides/data-controller-of-major-importance/)

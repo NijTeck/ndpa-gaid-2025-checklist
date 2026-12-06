@@ -116,7 +116,7 @@ def evaluate_car_deadline(incorporated_str: str, tier: str, as_of: date | None =
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="NDPA 2023 & GAID 2025 Reference CLI (Estreat Limited)")
+    parser = argparse.ArgumentParser(description="NDPA 2023 & GAID 2025 Reference CLI (Estreat Solutions Limited)")
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     p_breach = sub.add_parser("breach", help="Calculate 72-hour NDPA s.40 breach notification window in WAT")

@@ -2,7 +2,7 @@
 
 Open-source JSON datasets, printable Markdown checklist, and zero-dependency Python CLI for Nigeria's **Nigeria Data Protection Act (NDPA) 2023** and the **NDPC General Application and Implementation Directive (GAID) 2025**.
 
-Built and maintained by **[Estreat Limited](https://estreat.ng/)** (Lagos, Nigeria) to help Nigerian DPOs, compliance teams, engineers, and licensed Data Protection Compliance Organisations (DPCOs) structure compliance records ahead of the **31 March** annual Compliance Audit Return (CAR) deadline.
+Built and maintained by **[Estreat Solutions Limited](https://estreat.ng/)** (Lagos, Nigeria) to help Nigerian DPOs, compliance teams, engineers, and licensed Data Protection Compliance Organisations (DPCOs) structure compliance records ahead of the **31 March** annual Compliance Audit Return (CAR) deadline.
 
 ## What Is Included
 
@@ -37,8 +37,8 @@ python3 ndpa_checklist.py list --domain breach
 
 ## Regulatory Boundary
 
-Estreat Limited builds data protection compliance software in Lagos, Nigeria. Estreat is **not** a licensed Data Protection Compliance Organisation (DPCO) and **not** a law firm. Organisations required to file an annual Compliance Audit Return must have their audit conducted and filed through a DPCO licensed by the Nigeria Data Protection Commission (NDPC).
+Estreat Solutions Limited builds data protection compliance software in Lagos, Nigeria. Estreat is **not** a licensed Data Protection Compliance Organisation (DPCO) and **not** a law firm. Organisations required to file an annual Compliance Audit Return must have their audit conducted and filed through a DPCO licensed by the Nigeria Data Protection Commission (NDPC).
 
 ## License
 
-MIT License. Copyright (c) 2026 Estreat Limited.
+MIT License. Copyright (c) 2026 Estreat Solutions Limited.
